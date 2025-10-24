@@ -1,0 +1,152 @@
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+body {
+
+  background: linear-gradient(to right, #2b5876, #4e4376);
+
+   transition: 0.3s, color 0.3s;
+
+   background: linear-gradient(to right, #141e30, #243b55);
+
+   color: black;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+}
+
+
+.dark-mode {
+      background: #1c1c1c;
+      color: white;
+
+}
+
+
+
+    
+    .theme-toggle {
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+     position: absolute;
+      top: 20px;
+      right: 20px;
+    }
+
+
+    
+.container {
+
+  background: rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  width: 350px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+}
+
+h1 { margin-bottom: 15px; }
+
+input, select, button {
+
+  width: 80%;
+
+  margin: 10px 0;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  font-size: 16px;
+
+}
+
+button {
+
+  background: #fff;
+
+  color: #333;
+
+  transition: 0.3s;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background: #f11712;
+
+  color: white;
+
+}
+
+.result { margin-top: 20px; }
+
+
+
+.forecast {
+
+  margin-top: 20px;
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+
+  gap: 10px;
+
+  text-align: center;
+
+}
+
+.forecast-card {
+
+  background: rgba(255,255,255,0.2);
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  backdrop-filter: blur(5px);
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+.forecast-card img {
+
+  width: 50px;
+
+  height: 50px;
+
+}
+

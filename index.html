@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Weather App Pro</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script defer src="script.js"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+  <button class="theme-toggle" onclick="toggleTheme()"><i class="fas fa-moon"></i></button>
+
+  <div class="container">
+
+    <h1>🌦️ Weather App</h1>
+
+    <select id="citySelect" onchange="getWeatherFromDropdown()">
+
+      <option value="">-- Choose City --</option>
+
+      <!-- Existing cities -->
+
+      <option value="Delhi">Delhi</option>
+
+      <option value="Mumbai">Mumbai</option>
+
+      <option value="Dehradun">Dehradun</option>
+
+      <option value="Bengaluru">Bengaluru</option>
+
+      <option value="Chennai">Chennai</option>
+
+      <option value="Hyderabad">Hyderabad</option>
+
+      <option value="Pune">Pune</option>
+
+      <option value="Jaipur">Jaipur</option>
+
+      <option value="Lucknow">Lucknow</option>
+
+      <option value="Ahmedabad">Ahmedabad</option>
+
+      <option value="Kolkata">Kolkata</option>
+
+      <option value="Srinagar">Srinagar</option>
+
+      <option value="Shimla">Shimla</option>
+
+      <option value="Bhopal">Bhopal</option>
+
+      <option value="Patna">Patna</option>
+
+      <option value="Ranchi">Ranchi</option>
+
+      <option value="Raipur">Raipur</option>
+
+      <option value="Chandigarh">Chandigarh</option>
+
+      <option value="Guwahati">Guwahati</option>
+
+      <option value="Agra">Agra</option>
+
+      <option value="Varanasi">Varanasi</option>
+
+      <option value="Udaipur">Udaipur</option>
+
+      <option value="Amritsar">Amritsar</option>
+
+      <option value="Nagpur">Nagpur</option>
+
+      <option value="Nashik">Nashik</option>
+
+      <option value="Meerut">Meerut</option>
+
+      <option value="Noida">Noida</option>
+
+      <!-- Uttarakhand Cities -->
+
+      <option value="Champawat">Champawat</option>
+
+      <option value="Nainital">Nainital</option>
+
+      <option value="Haridwar">Haridwar</option>
+
+      <option value="Rishikesh">Rishikesh</option>
+
+      <option value="Almora">Almora</option>
+
+      <option value="Pithoragarh">Pithoragarh</option>
+
+      <option value="Rudrapur">Rudrapur</option>
+
+      <option value="Kashipur">Kashipur</option>
+
+      <option value="Roorkee">Roorkee</option>
+
+      <option value="Tehri">Tehri</option>
+
+      <option value="Haldwani">Haldwani</option>
+
+      <!-- World Countries (mapped to capitals) -->
+
+      <option value="Washington">USA</option>
+
+      <option value="Paris">France</option>
+
+      <option value="London">UK</option>
+
+      <option value="Berlin">Germany</option>
+
+      <option value="Tokyo">Japan</option>
+
+      <option value="Beijing">China</option>
+
+      <option value="Canberra">Australia</option>
+
+      <option value="Ottawa">Canada</option>
+
+      <option value="Rome">Italy</option>
+
+      <option value="Moscow">Russia</option>
+
+      <option value="Madrid">Spain</option>
+
+      <option value="Brasília">Brazil</option>
+
+      <option value="Seoul">South Korea</option>
+
+      <option value="Tehran">Iran</option>
+
+      <option value="Jakarta">Indonesia</option>
+
+      <option value="Kuala Lumpur">Malaysia</option>
+
+      <option value="Bangkok">Thailand</option>
+
+      <option value="Riyadh">Saudi Arabia</option>
+
+      <option value="Mexico City">Mexico</option>
+
+    </select>
+
+    <input type="text" id="cityInput" placeholder="Enter City Name" />
+
+    <button onclick="getWeather()">Search</button>
+
+    <button onclick="getLocationWeather()">📍 Get My Location</button>
+
+    <button onclick="startVoiceInput()">🎤 Voice Input</button>
+
+    <div class="result" id="weatherResult"></div>
+
+    <div class="forecast" id="forecastResult"></div>
+
+    <p id="dateTime"></p>
+
+  </div>
+
+</body>
+
+</html>
+
